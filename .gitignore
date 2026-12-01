@@ -1,0 +1,9 @@
+# Copyrighted Hayom Yom text -- supply your own and run tools/pack_data.py
+hayomYomsFull.json
+*.json
+HayomYomData.h
+# Build output and the device's original flash dump
+build/
+backup/
+__pycache__/
+.DS_Store
